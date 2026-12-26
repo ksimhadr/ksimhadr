@@ -6,9 +6,9 @@ I develop production tests for imaging and mixed-signal devices at STMicroelectr
 
 I completed my master's in AI and machine learning at IIT Kanpur. My capstone explored audio preprocessing for speech recognition in noisy environments.
 
-## [Semiconductor test lab · Seven synthetic experiments](https://ksimhadr.github.io/)
+## [Semiconductor test lab · Seven studies](https://ksimhadr.github.io/)
 
-I tested each approach against a specific engineering decision. These simulated results need independent validation before production use.
+I tested each approach against a specific engineering decision, using simulated data and, where noted, public datasets. No employer data is used. The results need independent validation before production use.
 
 | Study | What changed |
 |---|---|
@@ -21,6 +21,17 @@ I tested each approach against a specific engineering decision. These simulated 
 | [WaferVision](https://ksimhadr.github.io/#WaferVision) | Know when not to trust the AI · Of 182 maps scored at least 0.90 under heavy noise, 100 were wrong. |
 
 Source code is private. [Contact me for a walkthrough](https://www.linkedin.com/in/karthiksimhadri/).
+
+### Results at a glance
+
+<table>
+<tr><td><a href="https://ksimhadr.github.io/#YieldLens"><img src="images/YieldLens.png" width="400" alt="YieldLens results"></a></td><td><a href="https://ksimhadr.github.io/#YieldLens"><img src="images/YieldLens_Report.png" width="400" alt="YieldLens Report results"></a></td></tr>
+<tr><td><a href="https://ksimhadr.github.io/#ReleaseDiff"><img src="images/ReleaseDiff.png" width="400" alt="ReleaseDiff results"></a></td><td><a href="https://ksimhadr.github.io/#GuardBand"><img src="images/GuardBand.png" width="400" alt="GuardBand results"></a></td></tr>
+<tr><td><a href="https://ksimhadr.github.io/#LimitIQ"><img src="images/LimitIQ.png" width="400" alt="LimitIQ results"></a></td><td><a href="https://ksimhadr.github.io/#STDF-Explorer"><img src="images/STDFExplorer.png" width="400" alt="STDFExplorer results"></a></td></tr>
+<tr><td><a href="https://ksimhadr.github.io/#ADC-Insight"><img src="images/ADCInsight.png" width="400" alt="ADCInsight results"></a></td><td><a href="https://ksimhadr.github.io/#WaferVision"><img src="images/WaferVision.png" width="400" alt="WaferVision results"></a></td></tr>
+</table>
+
+**Data credits:** [SECOM](https://doi.org/10.24432/C54305), McCann and Johnston (2008), UCI Machine Learning Repository, CC BY 4.0 · [MixedWM38](https://github.com/Junliangwangdhu/WaferMap), J. Wang et al., IEEE Transactions on Semiconductor Manufacturing (2020) · Galaxy demo logs from [pystdf](https://github.com/cmars/pystdf)
 
 ### ⚙️ Core Technical Skills
 
